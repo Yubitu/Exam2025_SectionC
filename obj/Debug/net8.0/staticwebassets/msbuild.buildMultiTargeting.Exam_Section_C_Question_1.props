@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\Exam_Section_C_Question_1.props" />
-</Project>
